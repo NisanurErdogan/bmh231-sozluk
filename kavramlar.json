@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "HTTP, tarayıcının bir siteyi açmak için sunucuya istek göndermesini ve sunucunun da bu isteğe ilgili sayfayla yanıt dönmesini sağlayan iletişim protokolüdür. Durumsuz olarak çalışır; yani sunucu daha önceki istekleri hatırlamaz ve gelen her yeni isteği birbirinden bağımsız değerlendirir.",
+    "ornek": "Bir restoranda garsona sipariş verip yemeği almak gibidir; her yeni sipariş verdiğinizde garson önceki siparişinizi hatırlamadan sadece o an istediğinizi getirir."
+  },
+  {
+    "id": 2,
+    "terim": "TLS",
+    "ingilizce": "Transport Layer Security",
+    "hafta": 3,
+    "tanim": "TLS, tarayıcı ile sunucu arasında gidip gelen verileri şifreleyen bir güvenlik protokolüdür. Bağlantı kurulurken sunucunun gerçekten o site olduğunu sertifikayla kontrol eder, sonra iki tarafta da aynı gizli anahtar oluşur ve bütün veriler bu anahtarla şifrelenerek taşınır.",
+    "ornek": "Bir bankacılık sitesine şifrenizle giriş yaparken adres çubuğunda kilit simgesi görünür; TLS sayesinde şifreniz ağda başkaları tarafından okunamayacak şekilde şifrelenerek bankaya ulaşır."
+  },
+    {
+    "id": 3,
+    "terim": ".gitignore",
+    "ingilizce": "gitignore file",
+    "hafta": 4,
+    "tanim": ".gitignore, Git'in takip etmesini ve depoya göndermesini istemediğimiz dosya ve klasörleri belirttiğimiz bir liste dosyasıdır. Şifre gibi gizli bilgilerin, yeniden kurulabilen paketlerin ya da sistemin ürettiği gereksiz dosyaların depoya karışmasını engeller.",
+    "ornek": "Projede API anahtarlarının bulunduğu .env dosyasını veya indirilen paketlerin durduğu node_modules/ klasörünü .gitignore içine yazdığımızda, Git bunları görmezden gelir ve depoya yüklemez."
+  },
+    {
+    "id": 4,
+    "terim": "package.json",
+    "ingilizce": "package.json",
+    "hafta": 4,
+    "tanim": "package.json, bir Node.js projesinin kimlik kartı gibi çalışan ve projenin adını, sürümünü, kullandığı paketleri ve çalıştırma komutlarını tutan dosyadır. Bu dosya sayesinde projeyi açan biri, uygulamanın çalışması için hangi paketlerin gerektiğini ve projenin nasıl başlatılacağını tek bir yerden kolayca görür.",
+    "ornek": "Projenin package.json dosyasındaki scripts kısmına 'start': 'node index.js' eklendiğinde, terminale sadece npm start yazarak uygulamayı başlatabiliriz; dependencies kısmında ise projenin kullandığı dayjs gibi paketler ve sürümleri yer alır."
+  },
+    {
+    "id": 5,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Semantik HTML, sayfadaki her bölüm için sadece <div> kullanmak yerine içeriğin ne işe yaradığını ve rolünü anlatan anlamlı etiketler kullanmaktır. Bu sayede hem kodu okuyan kişiler hem de arama motorları ve ekran okuyucular sayfanın yapısını kolayca anlar.",
+    "ornek": "Bir sitenin üst menüsü için <div class='menu'> yazmak yerine <nav>, ana içeriği için <main> ve alt bilgisi için <footer> etiketlerini kullanmak semantik HTML'e örnektir."
+  },
+  {
+    "id": 6,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Flexbox, sayfadaki elemanları tek bir doğrultuda, yani yan yana (satır) ya da alt alta (sütun) dizmek için kullanılan bir CSS yöntemidir. Kapsayıcı kutuya display: flex yazdığımızda içindeki elemanların aralığını ve ortalanmasını çok daha rahat ayarlarız.",
+    "ornek": "Bir sitenin üst bandında logoyu en sola, menü bağlantılarını en sağa yaslayıp ikisini de dikeyde ortalamak için Flexbox kullanılır."
+  },
+    {
+    "id": 7,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "DOM, tarayıcının HTML kodunu okuyup bellekte ağaç yapısına çevirdiği halidir. JavaScript sayfadaki bir yazıyı değiştirmek ya da yeni bir eleman eklemek için bu ağaç yapısına ulaşır; orijinal HTML dosyası değişmez ama yaptığımız değişiklik ekranda görünür.",
+    "ornek": "Bir web sayfasında JavaScript ile document.querySelector('h1') yazıp başlığı seçerek metnini anında değiştirmek ya da sayfaya karanlık tema sınıfı eklemek DOM kullanımına örnektir."
+  },
+  {
+    "id": 8,
+    "terim": "Olay dinleyici",
+    "ingilizce": "Event listener",
+    "hafta": 6,
+    "tanim": "Olay dinleyici, kullanıcının sayfada yaptığı tıklama, tuşa basma ya da form gönderme gibi hareketleri takip edip o an istediğimiz fonksiyonu çalıştıran yapıdır. JavaScript'te addEventListener ile bir elemana bağlanır ve sayfanın kullanıcı hareketlerine tepki vermesini sağlar.",
+    "ornek": "Bir sayaç uygulamasında '+1' düğmesine click olay dinleyicisi eklendiğinde, kullanıcı düğmeye her tıkladığında sayacı bir artıran fonksiyon otomatik olarak çalışır."
+  },
+    {
+    "id": 9,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Promise, henüz tamamlanmamış bir asenkron işlemin gelecekte vereceği sonucu temsil eden bir JavaScript nesnesidir. İşlem sürerken bekleme (pending) durumundadır; sonuçlandığında ise ya başarılı bir değerle ya da bir hatayla döner.",
+    "ornek": "Bir kafede kahve siparişi verip sıra fişi almak gibidir; kahveniz hazırlanırken başka işlerinizle ilgilenebilir, hazır olunca çağrılıp siparişinizi alabilirsiniz."
+  },
+  {
+    "id": 10,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "JSON, sunucu ile tarayıcı arasında veri gönderip alırken veriyi düz metin halinde tutmamızı sağlayan bir yazım formatıdır. Farklı programlama dilleriyle uyumlu çalışır ve yazım kuralı olarak anahtarların da metin değerlerinin de çift tırnak içinde yazılması gerekir.",
+    "ornek": "Bir API'den proje bilgisi alırken veriler {\"id\": 1, \"baslik\": \"Saat Projesi\"} şeklinde metin olarak gelir; JavaScript tarafında ise JSON.parse() kullanarak bu metni işleyebileceğimiz bir nesneye dönüştürürüz."
+  },
+  {
+    "id": 11,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "fetch, JavaScript'in sayfayı yeniden yüklemeden arka planda bir sunucuya veya API'ye HTTP isteği atmasını ve veri alıp göndermesini sağlayan yerleşik bir fonksiyondur. Asenkron çalışarak geriye bir Promise döndürür; sunucudan gelen cevabı ise genellikle .json() ile ayrıştırıp sayfamızda kullanabileceğimiz veriye çeviririz.",
+    "ornek": "Bir sitede fetch('/api/projeler') ile sunucudan proje listesini çekip ekrana kartlar halinde yazdırmak ya da bir iletişim formundaki bilgileri sayfa yenilenmeden POST isteğiyle sunucuya göndermek fetch kullanımına örnektir."
+  },
+    {
+    "id": 12,
+    "terim": "Framework",
+    "ingilizce": "Frontend framework",
+    "hafta": 9,
+    "tanim": "Framework, web arayüzlerini hazır bir iskelet ve kurallar düzeni içinde geliştirmemizi sağlayan bir JavaScript aracıdır. Düz JavaScript'te olduğu gibi veri değiştiğinde ekranı tek tek elle güncellemek yerine sadece veriyi değiştiririz; arayüzü bu yeni veriye göre güncellemeyi framework kendisi halleder.",
+    "ornek": "Her malzemeyi tek tek tartıp sıfırdan uğraşmak yerine hazır pasta karışımıyla pasta yapmak gibidir; temel düzen hazırdır, biz sadece üzerine kendi içeriğimizi ekleriz (örneğin React, Vue veya Angular kullanmak)."
+  },
+  {
+    "id": 13,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bileşen, kendi görünümü, verisi ve tıklama gibi davranışları olan, tekrar tekrar kullanılabilen arayüz parçasıdır. Bütün sayfayı tek seferde yazmak yerine bu küçük parçaları iç içe geçirerek bir bileşen ağacı oluştururuz.",
+    "ornek": "Bir alışveriş sitesinde her ürün için aynı kutu yapısını tekrar tekrar kodlamak yerine bir <UrunKarti> bileşeni tanımlayıp sayfadaki her ürün için onu kullanmak buna örnektir."
+  },
+  {
+    "id": 14,
+    "terim": "Props",
+    "ingilizce": "Props",
+    "hafta": 9,
+    "tanim": "Props, üst bileşenin alt bileşene dışarıdan gönderdiği veri ve özellik değerleridir. Fonksiyon parametrelerine benzer şekilde çalışır; alt bileşen kendisine verilen bu değerleri yalnızca okur, doğrudan değiştiremez.",
+    "ornek": "Ana sayfa bileşeninin, altındaki <UrunKarti> bileşenine ürünün adını ve fiyat bilgisini (fiyat=250) göndermesi props kullanımına örnektir."
+  },
+    {
+    "id": 15,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Dal (branch), Git'te ana projedeki çalışan kodu bozmadan yeni bir özellik geliştirmek veya hata düzeltmek için açılan ayrı bir çalışma hattıdır. Bu ayrı kolda işimiz bittiğinde ve kodun sorunsuz çalıştığından emin olduğumuzda yaptığımız değişiklikleri ana dala (main) birleştiririz.",
+    "ornek": "Teslim edeceğimiz bir ödev dosyasının kopyasını alıp üzerinde yeni şeyler denemek gibidir; yazdıklarımız içimize sinmezse orijinal dosyamız hiç bozulmaz, beğenirsek de yaptığımız eklemeleri ana dosyaya aktarırız."
+  }
+]

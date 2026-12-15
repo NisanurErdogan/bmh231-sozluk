@@ -116,7 +116,87 @@
     "terim": "Dal",
     "ingilizce": "Branch",
     "hafta": 4,
-    "tanim": "Dal (branch), Git'te ana projedeki çalışan kodu bozmadan yeni bir özellik geliştirmek veya hata düzeltmek için açılan ayrı bir çalışma hattıdır. Bu ayrı kolda işimiz bittiğinde ve kodun sorunsuz çalıştığından emin olduğumuzda yaptığımız değişiklikleri ana dala (main) birleştiririz.",
+    "tanim": "Dal, Git'te ana projedeki çalışan kodu bozmadan yeni bir özellik geliştirmek veya hata düzeltmek için açılan ayrı bir çalışma hattıdır. Bu ayrı kolda işimiz bittiğinde ve kodun sorunsuz çalıştığından emin olduğumuzda yaptığımız değişiklikleri ana dala (main) birleştiririz.",
     "ornek": "Teslim edeceğimiz bir ödev dosyasının kopyasını alıp üzerinde yeni şeyler denemek gibidir; yazdıklarımız içimize sinmezse orijinal dosyamız hiç bozulmaz, beğenirsek de yaptığımız eklemeleri ana dosyaya aktarırız."
-  }
+  },
+  {
+  "id": 16,
+  "terim": "JavaScript",
+  "ingilizce": "JavaScript",
+  "hafta": 6,
+  "tanim": "JavaScript, tarayıcıların doğrudan çalıştırabildiği ve web sayfalarına işlevsellik kazandıran programlama dilidir. HTML ile sayfanın yapısını, CSS ile görünümünü oluşturduktan sonra; butonlara basıldığında ne olacağını, sayfadaki yazıların nasıl değişeceğini ya da sunucudan veri çekme gibi işlemleri JavaScript ile yazarız.",
+  "ornek": "Bir alışveriş sitesinde 'Sepete Ekle' butonuna tıkladığımızda sayfa yenilenmeden sağ üstteki sepet sayacının 0'dan 1'e çıkmasını sağlayan kod JavaScript ile yazılır."
+},
+{
+  "id": 17,
+  "terim": "API",
+  "ingilizce": "Application Programming Interface",
+  "hafta": 7,
+  "tanim": "API, iki farklı yazılımın birbirinden veri alıp verebilmesi için hazırlanmış bir ara kapı gibidir. Sunucu tarafında /api/projeler gibi kuralları belli URL adresleri açılır; tarayıcı bu adreslere HTTP isteği gönderir, sunucu da istenen bilgiyi genelde JSON formatında geri yollar.",
+  "ornek": "Bir sinema uygulamasında vizyondaki filmleri listelerken kodumuz doğrudan veritabanına girmez; bunun yerine sunucunun /api/filmler adresine istek atar ve oradan gelen JSON listesindeki film adlarını ekrana yazar."
+},
+{
+  "id": 18,
+  "terim": "Render",
+  "ingilizce": "Rendering",
+  "hafta": 10,
+  "tanim": "Render, elimizdeki verilerle tasarladığımız sayfa şablonunun birleştirilip tarayıcının ekranda göstereceği HTML koduna dönüştürülmesi işlemidir. Bu dönüştürme işleminin tarayıcıda mı yoksa sunucuda mı (nerede) ve sayfa istendiği anda mı yoksa önceden mi (ne zaman) yapılacağına göre farklı render yöntemleri ortaya çıkar.",
+  "ornek": "Kendi kavram sözlüğü projemizde kavramlar.json dosyasındaki kavramların verisi ile tek bir kart şablonunu birleştirip ekranda her kavram için kavram kartı olarak listelediğimizde render işlemini yapmış oluruz."
+},
+{
+  "id": 19,
+  "terim": "CSR",
+  "ingilizce": "Client-Side Rendering",
+  "hafta": 10,
+  "tanim": "CSR, sayfanın HTML içeriğinin sunucuda değil, doğrudan kullanıcının tarayıcısında oluşturulması yöntemidir. Sunucu tarayıcıya başlangıçta içi neredeyse boş bir HTML iskeleti ile birlikte JavaScript dosyalarını gönderir; tarayıcı da bu JavaScript kodunu çalıştırıp gerekli verileri çekerek ekrandaki görüntüyü kendisi üretir. İlk açılışta kodlar yüklenene kadar kısa bir bekleme olabilse de sayfa açıldıktan sonraki geçişler çok akıcıdır.",
+  "ornek": "Bir müzik dinleme uygulamasının web sitesine giriş yaptığımızda, sunucudan gelen JavaScript dosyası tarayıcımızda çalışır ve çalma listelerimizi API'den çekip ekranda listeler; farklı bir şarkıya veya listeye geçtiğimizde ise sayfa yeniden yüklenmeden tarayıcı içeriği anında günceller."
+},
+{
+  "id": 20,
+  "terim": "Meta-framework",
+  "ingilizce": "Meta-framework",
+  "hafta": 10,
+  "tanim": "Meta-framework, React veya Vue gibi bir arayüz framework'ünün üzerine kurulan ve bir web uygulaması için gereken diğer altyapıyı hazır sunan üst katmandır. Bize sayfa bazında render stratejisi seçme, dosya tabanlı sayfa yönlendirme ve küçük sunucu uç noktaları (API rotaları) gibi özellikler getirir; en bilinen örnekleri React tabanlı Next.js ve Vue tabanlı Nuxt'tır.",
+  "ornek": "Sadece React kullanmak tesisatı ve elektriği olmayan boş bir daireyi sıfırdan kurmaya benzer; Next.js gibi bir meta-framework ise bu altyapısı hazır bir eve taşınmak gibidir."
+},
+{
+  "id": 21,
+  "terim": "Backend",
+  "ingilizce": "Backend",
+  "hafta": 11,
+  "tanim": "Backend, bir web uygulamasının kullanıcının tarayıcıda gördüğü arayüzün (frontend) arkasında, sunucu tarafında çalışan görünmeyen kısmıdır. Tarayıcıdan gelen HTTP isteklerini karşılar; kullanıcının kimliğini ve yetkisini doğrular, gönderilen verileri denetler, iş kurallarını uygular ve veritabanıyla iletişim kurarak istenen veriyi HTML ya da JSON formatında geri döndürür.",
+  "ornek": "Bir ders kayıt sisteminde 'Dersi Seç' butonuna tıkladığımızda, seçtiğimiz dersin kontenjanının dolup dolmadığını kontrol eden, çakışan ders yoksa kaydımızı veritabanına işleyen ve ekrana 'Kayıt başarılı' bilgisini yollayan kısım backend tarafında çalışır."
+},
+{
+  "id": 22,
+  "terim": "Yönlendirme",
+  "ingilizce": "Routing",
+  "hafta": 11,
+  "tanim": "Yönlendirme, sunucuya gelen bir isteğin URL adresine ve HTTP yöntemine (GET, POST gibi) bakarak bu isteği karşılayacak doğru kod parçasıyla eşleştirme işlemidir. Adres hangi kaynağa erişmek istediğimizi, yöntem ise o kaynak üzerinde ne yapacağımızı (veri okuma mı, yeni kayıt ekleme mi) belirler; sunucu da bu eşleşmeye göre ilgili işlevi çalıştırır.",
+  "ornek": "Bir yemek sipariş sitesinde tarayıcıdan GET /restoranlar isteği geldiğinde yönlendirme mekanizması bunu 'aktif restoranları listele' fonksiyonuna aktarırken, POST /siparisler isteği geldiğinde ise 'yeni siparişi kaydet' işlevini çalıştırır."
+},
+{
+  "id": 23,
+  "terim": "Ara katman",
+  "ingilizce": "Middleware",
+  "hafta": 11,
+  "tanim": "Ara katman, sunucuya gelen her HTTP isteğinde asıl çalıştırılacak işlevden hemen önce devreye giren ortak kontrol ve hazırlık adımlarıdır. İstek ana koda ulaşmadan önce kullanıcının oturum açıp açmadığını denetleme, gelen isteklerin kaydını (log) tutma ya da gönderilecek veriyi sıkıştırma gibi her sayfada tekrarlanan işleri tek bir merkezden yürütmemizi sağlar.",
+  "ornek": "Üniversite sistemine ödev dosyası yüklemek istediğimizde, dosyamız sunucuya kaydedilmeden önce ara katman devreye girip oturumumuzun açık olup olmadığını kontrol eder ve isteği kayıt altına alarak (log) asıl kaydetme işlevine iletir."
+},
+{
+  "id": 24,
+  "terim": "ORM",
+  "ingilizce": "Object-Relational Mapping",
+  "hafta": 11,
+  "tanim": "ORM (Nesne-İlişki Eşleme), veritabanındaki tabloları ve satırları kullandığımız programlama dilindeki nesneler gibi yönetmemizi sağlayan bir araçtır. Doğrudan SQL sorguları yazmak yerine kendi kodumuzda nesne tabanlı metotlar çağırırız; ORM arka planda bu çağrıları uygun SQL sorgularına dönüştürerek veritabanıyla iletişimi kurar.",
+  "ornek": "Bir üniversite uygulamasında veritabanındaki Ogrenciler tablosundan tüm öğrencileri çekmek için uzun uzun SELECT * FROM Ogrenciler yazmak yerine kodumuzda Ogrenci.hepsiniGetir() gibi bir metot çağırırız; ORM bu komutu arka planda SQL sorgusuna çevirip gelen kayıtları bize nesne listesi olarak döndürür."
+},
+{
+  "id": 25,
+  "terim": "MVC",
+  "ingilizce": "Model-View-Controller",
+  "hafta": 11,
+  "tanim": "MVC, bir web uygulamasındaki kodları karışmasın diye görevlerine göre üç parçaya ayıran yapıdır. Model verileri ve veritabanı işlerini tutar, View kullanıcının ekranda gördüğü arayüzü oluşturur, Controller ise gelen isteği karşılayıp Model'den aldığı veriyi View'a gönderen aracı görevi görür. Bu ayrım sayesinde proje düzenli kalır ve tasarım ile arka plan kodları birbirinin işini bozmadan rahatça geliştirilebilir.",
+  "ornek": "Bir alışveriş sitesinde ayakkabılara tıkladığımızda isteği önce Controller alır, Model veritabanından ayakkabı fiyatlarını ve bilgilerini çeker, Controller da bu verileri View katmanına vererek ekranda ürün kartlarının görünmesini sağlar."
+}
 ]

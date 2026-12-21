@@ -3,6 +3,7 @@ let kavramlar = [];
 const kartlarAlani = document.getElementById("kartlar");
 const durum = document.getElementById("durum");
 const sayac = document.getElementById("sayac");
+const aramaKutusu = document.getElementById("arama");
 
 async function kavramlariYukle() {
   try {
@@ -53,5 +54,20 @@ function kartlariCiz(liste) {
     kartlarAlani.appendChild(kart);
   }
 }
+
+function listeyiGuncelle() {
+  const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+  const sonuc = kavramlar.filter(function (k) {
+    return (
+      k.terim.toLocaleLowerCase("tr").includes(aranan) ||
+      k.tanim.toLocaleLowerCase("tr").includes(aranan)
+    );
+  });
+
+  kartlariCiz(sonuc);
+}
+
+aramaKutusu.addEventListener("input", listeyiGuncelle);
 
 kavramlariYukle();

@@ -6,6 +6,7 @@
   <title>BMH231 Kavram Sözlüğü – Nisanur Erdoğan</title>
   <meta name="description" content="Web Programlama dersinde öğrendiğim kavramları kendi cümlelerimle açıkladığım Kavram Sözlüğü.">
   <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
 </head>
 <body>
 
@@ -29,48 +30,11 @@
     <button>Hafta 11</button>
   </div>
 
-  <main>
-    <article class="kart">
-      <h2>HTTP <span class="ingilizce">HyperText Transfer Protocol</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>HTTP, tarayıcının bir siteyi açmak için sunucuya istek göndermesini ve sunucunun da bu isteğe ilgili sayfayla yanıt dönmesini sağlayan iletişim protokolüdür. Durumsuz olarak çalışır; yani sunucu daha önceki istekleri hatırlamaz ve gelen her yeni isteği birbirinden bağımsız değerlendirir.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir restoranda garsona sipariş verip yemeği almak gibidir; her yeni sipariş verdiğinizde garson önceki siparişinizi hatırlamadan sadece o an istediğinizi getirir.</p>
-    </article>
+  <p id="durum">Kavramlar yükleniyor...</p>
+  <p id="sayac"></p>
 
-    <article class="kart">
-      <h2>.gitignore <span class="ingilizce">gitignore file</span></h2>
-      <p class="etiket">Hafta 4</p>
-      <p>.gitignore, Git'in takip etmesini ve depoya göndermesini istemediğimiz dosya ve klasörleri belirttiğimiz bir liste dosyasıdır. Şifre gibi gizli bilgilerin, yeniden kurulabilen paketlerin ya da sistemin ürettiği gereksiz dosyaların depoya karışmasını engeller.</p>
-      <p class="ornek"><strong>Örnek:</strong> Projede API anahtarlarının bulunduğu .env dosyasını veya indirilen paketlerin durduğu node_modules/ klasörünü .gitignore içine yazdığımızda, Git bunları görmezden gelir ve depoya yüklemez.</p>
-    </article>
-
-    <article class="kart">
-      <h2>Flexbox <span class="ingilizce">Flexible Box Layout</span></h2>
-      <p class="etiket">Hafta 5</p>
-      <p>Flexbox, sayfadaki elemanları tek bir doğrultuda, yani yan yana (satır) ya da alt alta (sütun) dizmek için kullanılan bir CSS yöntemidir. Kapsayıcı kutuya display: flex yazdığımızda içindeki elemanların aralığını ve ortalanmasını çok daha rahat ayarlarız.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir sitenin üst bandında logoyu en sola, menü bağlantılarını en sağa yaslayıp ikisini de dikeyde ortalamak için Flexbox kullanılır.</p>
-    </article>
-
-    <article class="kart">
-      <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
-      <p class="etiket">Hafta 6</p>
-      <p>DOM, tarayıcının HTML kodunu okuyup bellekte ağaç yapısına çevirdiği halidir. JavaScript sayfadaki bir yazıyı değiştirmek ya da yeni bir eleman eklemek için bu ağaç yapısına ulaşır; orijinal HTML dosyası değişmez ama yaptığımız değişiklik ekranda görünür.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir web sayfasında JavaScript ile document.querySelector('h1') yazıp başlığı seçerek metnini anında değiştirmek ya da sayfaya karanlık tema sınıfı eklemek DOM kullanımına örnektir.</p>
-    </article>
-
-    <article class="kart">
-      <h2>fetch <span class="ingilizce">Fetch API</span></h2>
-      <p class="etiket">Hafta 7</p>
-      <p>fetch, JavaScript'in sayfayı yeniden yüklemeden arka planda bir sunucuya veya API'ye HTTP isteği atmasını ve veri alıp göndermesini sağlayan yerleşik bir fonksiyondur. Asenkron çalışarak geriye bir Promise döndürür; sunucudan gelen cevabı ise genellikle .json() ile ayrıştırıp sayfamızda kullanabileceğimiz veriye çeviririz.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir sitede fetch('/api/projeler') ile sunucudan proje listesini çekip ekrana kartlar halinde yazdırmak ya da bir iletişim formundaki bilgileri sayfa yenilenmeden POST isteğiyle sunucuya göndermek fetch kullanımına örnektir.</p>
-    </article>
-
-    <article class="kart">
-      <h2>Framework <span class="ingilizce">Frontend framework</span></h2>
-      <p class="etiket">Hafta 9</p>
-      <p>Framework, web arayüzlerini hazır bir iskelet ve kurallar düzeni içinde geliştirmemizi sağlayan bir JavaScript aracıdır. Düz JavaScript'te olduğu gibi veri değiştiğinde ekranı tek tek elle güncellemek yerine sadece veriyi değiştiririz; arayüzü bu yeni veriye göre güncellemeyi framework kendisi halleder.</p>
-      <p class="ornek"><strong>Örnek:</strong> Her malzemeyi tek tek tartıp sıfırdan uğraşmak yerine hazır pasta karışımıyla pasta yapmak gibidir; temel düzen hazırdır, biz sadece üzerine kendi içeriğimizi ekleriz (örneğin React, Vue veya Angular kullanmak).</p>
-    </article>
+  <main id="kartlar">
+    
   </main>
 
   <footer>

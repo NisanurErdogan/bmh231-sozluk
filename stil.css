@@ -53,6 +53,7 @@ main {
   font-size: 14px;
   font-weight: normal;
   color: #666;
+  display: block;
 }
 
 .etiket {

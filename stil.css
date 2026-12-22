@@ -34,6 +34,12 @@ header {
   cursor: pointer;
 }
 
+.arac-cubugu button.secili {
+  background: #7e22ce;
+  color: white;
+  border-color: #7e22ce;
+}
+
 main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));

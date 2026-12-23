@@ -198,5 +198,45 @@
   "hafta": 11,
   "tanim": "MVC, bir web uygulamasındaki kodları karışmasın diye görevlerine göre üç parçaya ayıran yapıdır. Model verileri ve veritabanı işlerini tutar, View kullanıcının ekranda gördüğü arayüzü oluşturur, Controller ise gelen isteği karşılayıp Model'den aldığı veriyi View'a gönderen aracı görevi görür. Bu ayrım sayesinde proje düzenli kalır ve tasarım ile arka plan kodları birbirinin işini bozmadan rahatça geliştirilebilir.",
   "ornek": "Bir alışveriş sitesinde ayakkabılara tıkladığımızda isteği önce Controller alır, Model veritabanından ayakkabı fiyatlarını ve bilgilerini çeker, Controller da bu verileri View katmanına vererek ekranda ürün kartlarının görünmesini sağlar."
+},
+{
+  "id": 26,
+  "terim": "Veritabanı",
+  "ingilizce": "Database",
+  "hafta": 12,
+  "tanim": "Veritabanı, bir uygulamadaki verileri karmaşa olmadan düzenli bir şekilde saklayıp, istediğimiz bilgiyi hızlıca arayıp güncelleyebildiğimiz depo yapısıdır. Verinin kendisini saklayan bu yapıyı yöneten yazılıma ise VTYS (DBMS) denir; PostgreSQL ve MySQL buna en bilinen örneklerdir.",
+  "ornek": "Bir kitapçının web sitesinde binlerce kitabın adını, yazarını, fiyatını ve stok durumunu tek tek sayfalara yazmak yerine bir veritabanında düzenli tuttuğumuzda, kullanıcı aradığı kitabı saniyeler içinde bulabilir; bir kitap satıldığında da stok sayısı anında güncellenir."
+},
+{
+  "id": 27,
+  "terim": "Birincil anahtar",
+  "ingilizce": "Primary key",
+  "hafta": 12,
+  "tanim": "Birincil anahtar, bir tablodaki her satırı tek başına ve benzersiz olarak tanıtan ve başka bir satırda aynısı tekrarlanamayan sütundur. Böylece tabloda birbirine çok benzeyen kayıtlar olsa bile aradığımız satırı karışıklık olmadan doğrudan bulabiliyoruz.",
+  "ornek": "Okulda adı ve soyadı tamamen aynı olan iki öğrenci olabilir ama her öğrencinin kendine özel bir öğrenci numarası vardır. Öğrenci tablosundaki bu numara sütunu birincil anahtar görevi görür ve bir not girileceğinde ya da güncelleneceğinde doğru kişinin kaydını bulmamızı sağlar."
+},
+{
+  "id": 28,
+  "terim": "Yabancı anahtar",
+  "ingilizce": "Foreign key",
+  "hafta": 12,
+  "tanim": "Yabancı anahtar, bir tablonun içinde yer alıp başka bir tablonun birincil anahtarını (primary key) gösteren sütundur. Bu sayede iki farklı tabloyu birbirine bağlarız ve aynı bilgiyi her satırda tekrar tekrar yazmak yerine tek bir yerden yönetip güncelleyebiliriz.",
+  "ornek": "Bir kitapçının veritabanında 'Kitaplar' ve 'Yazarlar' diye iki ayrı tablo düşünelim. Her kitabın yanına yazarın adını ve soyadını tekrar tekrar yazmak yerine, kitaplar tablosuna bir yazar_id sütunu ekleriz ve bu sütun yazarlar tablosundaki birincil anahtarı gösterir. Böylece bir yazarın bilgisinde değişiklik ya da düzeltme yapmamız gerektiğinde, o yazarın tüm kitaplarını tek tek güncellemek yerine sadece yazarlar tablosunda tek bir yeri değiştirmemiz yeterli olur."
+},
+{
+  "id": 29,
+  "terim": "SQL",
+  "ingilizce": "Structured Query Language",
+  "hafta": 12,
+  "tanim": "SQL, ilişkisel veritabanlarıyla anlaşmamızı sağlayan sorgu dilidir; PostgreSQL, MySQL ya da SQLite gibi sistemlerin hepsi temel olarak bu dili kullanır. Yazımı günlük İngilizceye benzediği için ilk bakışta bile ne yaptığı kolayca anlaşılır ve veritabanındaki verileri ekleme, okuma, güncelleme ve silme (CRUD) işlerinin hepsini SQL ile yaparız.",
+  "ornek": "Bir kitapçının veritabanında fiyatı 200 TL'nin altındaki kitapları görmek istediğimde SQL ile SELECT sorgusu atıp o kitapları çekerim; yeni bir kitap eklendiğinde INSERT, fiyatı değiştiğinde ise UPDATE komutunu kullanırım."
+},
+{
+  "id": 30,
+  "terim": "NoSQL",
+  "ingilizce": "NoSQL (Not only SQL)",
+  "hafta": 12,
+  "tanim": "NoSQL, verileri klasik tablo ve sütun mantığına sıkıştırmadan, JSON belgeleri ya da anahtar-değer çiftleri gibi daha esnek şekillerde saklayabildiğimiz veritabanı türüdür. Önceden belirlenmiş sabit bir şema (hangi alanların ya da sütunların olacağı) zorunluluğu olmadığı için her kayıtta farklı alanlar tutabiliyoruz ve bu da verimiz çok büyüdüğünde veya yapımız sürekli değiştiğinde işimizi oldukça kolaylaştırıyor.",
+  "ornek": "Bir yemek siparişi uygulamasında her restoranın menü bilgileri farklı olabilir. Bir pizzacıda hamur kalınlığı ve malzeme seçimi varken, bir tatlıcıda porsiyon sayısı ve sos seçeneği vardır. NoSQL kullandığımızda her yemeği kendi özellikleriyle ayrı bir kayıt olarak saklayabiliriz ve böylece tüm restoranları tek bir sabit tablo kalıbına sığdırmaya çalışmak zorunda kalmayız."
 }
 ]

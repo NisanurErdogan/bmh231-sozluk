@@ -5,6 +5,7 @@ const durum = document.getElementById("durum");
 const sayac = document.getElementById("sayac");
 const aramaKutusu = document.getElementById("arama");
 const dugmeler = document.querySelectorAll(".arac-cubugu button");
+const temaDugmesi = document.querySelector("#tema-dugmesi");
 let seciliHafta = "tumu";
 
 async function kavramlariYukle() {
@@ -83,5 +84,10 @@ for (const d of dugmeler) {
     listeyiGuncelle();
   });
 }
+
+temaDugmesi.addEventListener("click", () => {
+const koyuMu = document.body.classList.toggle("koyu");
+temaDugmesi.textContent = koyuMu ? "Açık tema" : "Koyu tema";
+ });
 
 kavramlariYukle();

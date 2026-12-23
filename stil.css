@@ -76,3 +76,49 @@ footer {
   margin-top: 24px;
   color: #666;
 }
+
+body.koyu {
+  background: #121826;
+  color: #e6ecf1;
+}
+
+body.koyu h1 {
+  color: #ffffff;
+}
+
+body.koyu .kart {
+  background: #1e2536;
+  color: #e6ecf1;
+}
+
+body.koyu .ingilizce {
+  color: #a9b4c0;
+}
+
+body.koyu input {
+  background: #1e2536;
+  color: #e6ecf1;
+  border-color: #3a4560;
+}
+
+body.koyu .arac-cubugu button {
+  background: #1e2536;
+  color: #e6ecf1;
+  border-color: #3a4560;
+}
+
+body.koyu .arac-cubugu button.secili {
+  background: #7e22ce;
+  color: white;
+  border-color: #7e22ce;
+}
+
+body.koyu footer {
+  color: #a9b4c0;
+}
+
+body.koyu #tema-dugmesi {
+  background: #1e2536;
+  color: #e6ecf1;
+  border-color: #3a4560;
+}
